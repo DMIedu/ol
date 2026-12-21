@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>After O/L courses – DMI Computer Education</title>
+<meta name="claude:search" content="A bilingual Tamil and English single-page website for students who have finished their O/L exam, listing IT, AI and English courses with pictures, new batch dates, branches and WhatsApp buttons. Visitors read about courses, switch language, ask on WhatsApp and share the page to friends' WhatsApp groups. Navy, yellow and orange course landing page, like a school admissions leaflet turned into a website.">
+<meta name="description" content="O/L பரீட்சை எழுதிய மாணவர்களுக்கு IT, AI, Spoken English, IELTS, PTE கற்கைநெறிகள் – DMI Computer Education, Since 2008. 6 கிளைகள்.">
+<meta property="og:title" content="After O/L – IT + English + AI | DMI Computer Education">
+<meta property="og:description" content="O/L முடிந்ததும் வீணாக்காமல் IT, AI, ஆங்கிலம் கற்றுக்கொள்ளுங்கள். புதிய வகுப்புகள் 28/12/2026 முதல்.">
+<meta property="og:image" content="https://dmiedu.github.io/ol/images/share-cover.jpg">
+<meta property="og:url" content="https://dmiedu.github.io/ol/">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Poppins:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--navy:#0b1d4a;--navy2:#132b66;--yel:#ffd200;--org:#f39200;--bg:light-dark(#ffffff,#0a1533);--soft:light-dark(#f2f5fb,#111f45);--card:light-dark(#ffffff,#13244f);--ink:light-dark(#0e1a36,#eef2fb);--mut:light-dark(#4a5672,#b4bfd8);--line:light-dark(#dfe5f1,#22356b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Poppins,"Noto Sans Tamil",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+html[lang=ta] .en,html[lang=en] .ta{display:none!important}
+html[lang=ta] body{font-family:"Noto Sans Tamil",Poppins,system-ui,sans-serif}
+h1,h2,h3{line-height:1.1;margin:0}
+h2{font:700 clamp(30px,5vw,44px)/1.1 Oswald,"Noto Sans Tamil",sans-serif;color:var(--ink)}
+html[lang=ta] h2{font-family:"Noto Sans Tamil",Oswald,sans-serif;font-size:clamp(24px,4vw,36px)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+section{padding:64px 0}
+.lead{color:var(--mut);max-width:680px;margin:10px 0 0}
+a{color:inherit}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 20px;border-radius:999px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:15px;font-family:inherit}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--org);outline-offset:2px}
+.wa{background:#25d366;color:#08331a}.yel{background:var(--yel);color:var(--navy)}.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.6)}
+.btn svg{width:20px;height:20px;flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- ========== HEADER ========== -->
+<style>
+header{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff;box-shadow:0 2px 14px rgba(0,0,0,.25)}
+header .wrap{display:flex;align-items:center;gap:14px;height:66px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo img{height:44px;border-radius:4px}
+.logo small{display:block;font-size:11px;letter-spacing:.5px;color:var(--yel);line-height:1.2}
+.logo b{display:block;font:600 15px/1.1 Oswald,sans-serif}
+nav{display:flex;gap:18px;margin-left:auto;font-size:14px}
+nav a{text-decoration:none;opacity:.9}nav a:hover{color:var(--yel)}
+.lang{display:flex;background:rgba(255,255,255,.12);border-radius:999px;padding:3px}
+.lang button{border:0;background:none;color:#fff;font:600 13px Poppins,"Noto Sans Tamil",sans-serif;padding:0 12px;min-height:38px;border-radius:999px;cursor:pointer}
+html[lang=ta] .lang [data-l=ta],html[lang=en] .lang [data-l=en]{background:var(--yel);color:var(--navy)}
+@media(max-width:860px){nav{display:none}.lang{margin-left:auto}}
+@media(max-width:420px){.logo b{display:none}}
+</style>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top"><img src="images/dmi-logo.jpg" alt="DMI Computer Education"><span><b>DMI Computer Education</b><small>SINCE 2008</small></span></a>
+    <nav>
+      <a href="#it"><span class="ta">IT கற்கைகள்</span><span class="en">IT courses</span></a>
+      <a href="#english"><span class="ta">ஆங்கிலம்</span><span class="en">English</span></a>
+      <a href="#batches"><span class="ta">புதிய வகுப்புகள்</span><span class="en">New batches</span></a>
+      <a href="#branches"><span class="ta">கிளைகள்</span><span class="en">Branches</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button data-l="ta" type="button">தமிழ்</button><button data-l="en" type="button">English</button>
+    </div>
+  </div>
+</header>
+
+<!-- ========== HERO ========== -->
+<style>
+.hero{background:var(--navy);color:#fff;padding:0;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-120px;top:-80px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(255,210,0,.22),transparent 65%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:28px;align-items:end;position:relative}
+.hero .txt{padding:56px 0 52px}
+.since{display:inline-block;background:var(--yel);color:var(--navy);font-weight:700;font-size:13px;padding:4px 14px;border-radius:999px}
+.hero h1{font:700 clamp(58px,10vw,112px)/.95 Oswald,sans-serif;margin:16px 0 6px;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--org)}
+.eq{font:700 clamp(22px,3.4vw,34px)/1.2 Oswald,sans-serif;margin:0}
+.eq .i{color:#6fb4ff}.eq .e{color:var(--org)}.eq .a{color:var(--yel)}
+.keys{font:600 clamp(17px,2.3vw,22px)/1.45 "Noto Sans Tamil",sans-serif;margin:10px 0 0;color:#dfe7ff}
+.keys b{color:var(--yel)}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px;font-size:13px}
+.chips span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:6px 12px;border-radius:8px}
+.photo{align-self:end;display:flex;justify-content:center}
+.photo img{width:100%;max-width:420px;display:block;border-radius:28px 28px 0 0;border:6px solid var(--yel);border-bottom:0;aspect-ratio:380/850;object-fit:cover;object-position:top;max-height:560px}
+@media(max-width:780px){.hero .wrap{grid-template-columns:1fr}.hero .txt{padding:40px 0 10px}.photo img{max-height:360px;max-width:300px}}
+</style>
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="txt">
+      <span class="since">DMI · SINCE 2008</span>
+      <h1>AFTER <em>O/L</em></h1>
+      <p class="eq"><span class="i">IT</span> + <span class="e">English</span> + <span class="a">AI</span> = Your Future Ready Skills</p>
+      <p class="keys ta">கணினி + ஆங்கிலம் + AI – உங்கள் எதிர்காலத்தின் <b>மூன்று சாவிகள்</b></p>
+      <p class="keys en">Build the skills for your next step – while you wait for your results.</p>
+      <div class="cta">
+        <a class="btn yel" href="#it"><span class="ta">கற்கைநெறிகளைப் பாருங்கள்</span><span class="en">See the courses</span></a>
+        <a class="btn wa" data-wa="hero" href="https://wa.me/94777173517" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.4.2.5.3.1.2.1.7-.1 1.3z"/></svg><span class="ta">WhatsApp-ல் கேளுங்கள்</span><span class="en">Ask on WhatsApp</span></a>
+        <a class="btn ghost" href="#share"><span class="ta">நண்பர்களுக்கு அனுப்புங்கள்</span><span class="en">Share with friends</span></a>
+      </div>
+      <div class="chips">
+        <span class="ta">6 கிளைகள்</span><span class="en">6 branches</span>
+        <span>British Council IELTS Registration Centre</span>
+        <span class="ta">வார நாள் & வார இறுதி வகுப்புகள்</span><span class="en">Weekday & weekend batches</span>
+      </div>
+    </div>
+    <div class="photo"><img src="images/hero-student.jpg" alt="Student holding a DMI book"></div>
+  </div>
+</section>
+
+<!-- ========== WHY NOW ========== -->
+<style>
+.now{background:var(--yel);color:var(--navy);padding:34px 0}
+.now .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px;align-items:center}
+.now h2{color:var(--navy);font-size:clamp(26px,4vw,38px)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.steps div{background:rgba(255,255,255,.55);border-radius:14px;padding:14px 16px;font-size:15px;line-height:1.45}
+.steps b{display:block;font:700 26px Oswald,sans-serif;color:var(--org)}
+@media(max-width:780px){.now .wrap,.steps{grid-template-columns:1fr}}
+</style>
+<section class="now">
+  <div class="wrap">
+    <h2><span class="ta">பெறுபேறு வரும் வரை காத்திருக்கும் மாதங்களை வீணாக்காதீர்கள்!</span><span class="en">Don't waste the wait!</span></h2>
+    <div class="steps">
+      <div><b>1</b><span class="ta">இப்போதே IT அல்லது ஆங்கிலம் ஒன்றைத் தொடங்குங்கள்</span><span class="en">Start an IT or English course now</span></div>
+      <div><b>2</b><span class="ta">A/L வகுப்புகள் தொடங்கும் முன் ஒரு சான்றிதழுடன் முடியுங்கள்</span><span class="en">Finish with a certificate before A/L classes begin</span></div>
+      <div><b>3</b><span class="ta">உயர்கல்வி, வேலை, வெளிநாட்டுக் கல்விக்குத் தயாராகுங்கள்</span><span class="en">Be ready for higher studies, jobs or studying abroad</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== COURSES (shared card style) ========== -->
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px;margin-top:30px}
+.course{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 6px 22px rgba(11,29,74,.07)}
+.pic{aspect-ratio:3/2;position:relative;background:linear-gradient(135deg,var(--navy),var(--navy2));overflow:hidden}
+.pic img{width:100%;height:100%;object-fit:cover;display:block;position:relative;z-index:1}
+.pic .fb{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:#fff;font:700 clamp(28px,4vw,38px)/1 Oswald,sans-serif;padding:16px}
+.pic .fb small{display:block;font:500 13px Poppins,sans-serif;color:var(--yel);margin-top:8px}
+.eng .pic{background:linear-gradient(135deg,#f39200,#ffb43a)}.eng .pic .fb small{color:var(--navy)}
+.tag{position:absolute;z-index:2;left:12px;top:12px;background:var(--yel);color:var(--navy);font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px}
+.body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.body h3{font:600 20px/1.2 Poppins,"Noto Sans Tamil",sans-serif}
+.body .sub{color:var(--org);font-weight:600;font-size:14px;margin:-2px 0 0}
+.body ul{margin:4px 0 8px;padding-left:18px;color:var(--mut);font-size:14.5px;line-height:1.5}
+.body .btn{margin-top:auto;align-self:flex-start;min-height:44px;padding:8px 16px;font-size:14px}
+.band{background:var(--soft)}
+</style>
+<section id="it">
+  <div class="wrap">
+    <h2><span class="ta">IT & AI கற்கைநெறிகள்</span><span class="en">IT & AI courses</span></h2>
+    <p class="lead"><span class="ta">நடைமுறைப் பயிற்சியுடன் கூடிய நவீன கணினி ஆய்வுகூடங்களில் – வேலைக்குத் தேவையான கணினித் திறன்கள்.</span><span class="en">Job-ready computer skills, taught hands-on in modern labs with practical projects.</span></p>
+    <div class="grid" id="itGrid"></div>
+  </div>
+</section>
+
+<section id="english" class="band">
+  <div class="wrap">
+    <h2><span class="ta">ஆங்கிலம் & மொழிக் கற்கைகள்</span><span class="en">English & language courses</span></h2>
+    <p class="lead"><span class="ta">ஆங்கிலத்தில் நம்பிக்கையுடன் பேசுங்கள். IELTS, PTE, UKVI பரீட்சைகளுக்கும் தயாராகுங்கள் – DMI ஒரு British Council IELTS Registration Centre.</span><span class="en">Speak English with confidence, and prepare for IELTS, PTE and UKVI – DMI is a British Council IELTS Registration Centre.</span></p>
+    <div class="grid" id="enGrid"></div>
+  </div>
+</section>
+
+<!-- ========== OFFER ========== -->
+<style>
+.offer{background:var(--org);color:#fff;padding:40px 0}
+.offer .wrap{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.offer h2{color:#fff;font-size:clamp(26px,4vw,40px)}
+.offer p{margin:6px 0 0;font-size:17px}
+.offer .btn{background:var(--navy);color:#fff}
+</style>
+<section class="offer">
+  <div class="wrap">
+    <div>
+      <h2><span class="ta">IT + ஆங்கிலம் இரண்டையும் சேர்ந்து படியுங்கள்</span><span class="en">Study IT + English together</span></h2>
+      <p><span class="ta">இரண்டு கற்கைகளிலும் இணைபவர்களுக்கு விசேட சலுகை – எம்மிடம் கேளுங்கள்.</span><span class="en">Special offer for joining both courses – ask us. Get job-ready in a few months!</span></p>
+    </div>
+    <a class="btn" data-wa="combo" href="https://wa.me/94777173517" target="_blank" rel="noopener"><span class="ta">சலுகை பற்றிக் கேளுங்கள்</span><span class="en">Ask about the offer</span></a>
+  </div>
+</section>
+
+<!-- ========== WHY DMI ========== -->
+<style>
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+@media(max-width:860px){.why{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.why{grid-template-columns:1fr}}
+.why div{border-left:4px solid var(--yel);background:var(--soft);padding:16px 18px;border-radius:0 14px 14px 0}
+.why b{display:block;font-size:16.5px;margin-bottom:3px}
+.why span{color:var(--mut);font-size:14.5px}
+</style>
+<section id="why">
+  <div class="wrap">
+    <h2><span class="ta">ஏன் DMI?</span><span class="en">Why DMI?</span></h2>
+    <div class="why">
+      <div><b class="ta">2008 முதல்</b><b class="en">Since 2008</b><span class="ta">வட மாகாணத்தில் நம்பிக்கையான கல்வி நிறுவனம்</span><span class="en">A trusted name in the Northern Province</span></div>
+      <div><b class="ta">அனுபவமுள்ள பயிற்றுநர்கள்</b><b class="en">Experienced trainers</b><span class="ta">IT மற்றும் ஆங்கிலத்தில் தகுதியான ஆசிரியர்கள்</span><span class="en">Qualified IT and English teachers</span></div>
+      <div><b class="ta">நவீன ஆய்வுகூடங்கள்</b><b class="en">Modern labs & facilities</b><span class="ta">ஒவ்வொரு மாணவருக்கும் நடைமுறைப் பயிற்சி</span><span class="en">Hands-on practice for every student</span></div>
+      <div><b class="ta">நடைமுறைச் செயற்திட்டங்கள்</b><b class="en">Practical projects</b><span class="ta">கற்றதை உண்மையான வேலையாகச் செய்து பாருங்கள்</span><span class="en">Turn what you learn into real work</span></div>
+      <div><b>British Council</b><span class="ta">IELTS பதிவு நிலையம் – பரீட்சைப் பதிவும் எம்மிடமே</span><span class="en">IELTS Registration Centre – register for your exam with us</span></div>
+      <div><b class="ta">DMI LMS</b><b class="en">DMI LMS</b><span class="ta">பாடங்கள், புள்ளிகள், சான்றிதழ் விண்ணப்பம் – dmi.lk இல் ஒன்லைனில்</span><span class="en">Lessons, marks and certificate applications online at dmi.lk</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== BATCHES ========== -->
+<style>
+.batches{background:var(--navy);color:#fff}
+.batches h2{color:#fff}
+.dates{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:26px}
+.dates div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:16px 12px;text-align:center}
+.dates small{display:block;color:#9fb4e6;font-weight:600;font-size:13px}
+.dates b{display:block;font:700 clamp(22px,2.6vw,30px)/1.2 Oswald,sans-serif;color:var(--yel);margin:4px 0}
+.dates span{font-size:14px}
+.dates .sat{border-color:var(--org)}.dates .sat span{color:var(--org);font-weight:600}
+.bnote{margin:18px 0 0;color:#cdd8f3}
+@media(max-width:780px){.dates{grid-template-columns:repeat(2,minmax(0,1fr))}.dates div:last-child{grid-column:1/-1}}
+</style>
+<section class="batches" id="batches">
+  <div class="wrap">
+    <h2><span class="ta">புதிய வகுப்புகள் ஆரம்பம்</span><span class="en">New batches from</span></h2>
+    <div class="dates">
+      <div><small>Batch 1</small><b>28/12/2026</b><span class="ta">திங்கள்</span><span class="en">Monday</span></div>
+      <div><small>Batch 2</small><b>04/01/2027</b><span class="ta">திங்கள்</span><span class="en">Monday</span></div>
+      <div><small>Batch 3</small><b>11/01/2027</b><span class="ta">திங்கள்</span><span class="en">Monday</span></div>
+      <div><small>Batch 4</small><b>18/01/2027</b><span class="ta">திங்கள்</span><span class="en">Monday</span></div>
+      <div class="sat"><small>Batch 5</small><b>23/01/2027</b><span class="ta">சனிக்கிழமை</span><span class="en">Saturday</span></div>
+    </div>
+    <p class="bnote"><span class="ta">வார நாள் மற்றும் வார இறுதி வகுப்புகள் உண்டு. இடங்கள் மட்டுப்படுத்தப்பட்டவை – உங்கள் அருகிலுள்ள கிளையில் இப்போதே பதிவு செய்யுங்கள்.</span><span class="en">Weekday and weekend batches. Seats are limited – register at your nearest branch now.</span></p>
+  </div>
+</section>
+
+<!-- ========== FEEDBACK ========== -->
+<style>
+.fbk{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px;margin-top:28px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.q p{margin:0;font-size:15.5px}
+.q .who{display:flex;gap:12px;align-items:center;margin-top:auto}
+.q .who img,.q .who i{width:46px;height:46px;border-radius:50%;object-fit:cover;background:var(--yel);display:grid;place-items:center;font:700 18px Oswald,sans-serif;font-style:normal;color:var(--navy);flex:none}
+.q .who b{display:block;font-size:15px}.q .who small{color:var(--mut)}
+.tt{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;background:#111;color:#fff;border-radius:20px;padding:24px 26px;margin-top:24px}
+.tt h3{font:600 21px/1.3 Poppins,"Noto Sans Tamil",sans-serif}
+.tt p{margin:4px 0 0;color:#c9c9c9;font-size:15px}
+.tt .btn{background:#fe2c55;color:#fff}
+.tt .btn.w{background:#fff;color:#111}
+</style>
+<section id="feedback" class="band">
+  <div class="wrap">
+    <h2><span class="ta">எமது மாணவர்கள் சொல்வது</span><span class="en">What our students say</span></h2>
+    <div class="fbk" id="fbGrid"></div>
+    <div class="tt">
+      <div>
+        <h3><span class="ta">எமது மாணவர்களின் வீடியோக்களை TikTok-ல் பாருங்கள்</span><span class="en">Watch our students on TikTok</span></h3>
+        <p><span class="ta">வகுப்பறை, பரீட்சை, presentation – DMI-யின் உண்மையான தருணங்கள்.</span><span class="en">Classes, exams and presentations – real moments at DMI.</span></p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px">
+        <a class="btn" href="https://www.tiktok.com/@dmijaffna" target="_blank" rel="noopener">TikTok @dmijaffna</a>
+        <a class="btn w" data-wa="feedback" href="https://wa.me/94777173517" target="_blank" rel="noopener"><span class="ta">உங்கள் கருத்தை அனுப்புங்கள்</span><span class="en">Send your feedback</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== BRANCHES ========== -->
+<style>
+.br{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px;margin-top:28px}
+.b{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;display:flex;flex-direction:column;gap:6px}
+.b h3{font:700 22px Oswald,"Noto Sans Tamil",sans-serif;color:var(--navy2)}
+:root[data-theme=dark] .b h3{color:var(--yel)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .b h3{color:var(--yel)}}
+.b p{margin:0;color:var(--mut);font-size:14.5px}
+.b .ph{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.b .ph a{display:inline-flex;align-items:center;min-height:40px;padding:6px 12px;border-radius:10px;background:var(--soft);text-decoration:none;font-weight:600;font-size:14.5px}
+.b .ph a.m{background:var(--navy);color:#fff}
+</style>
+<section id="branches">
+  <div class="wrap">
+    <h2><span class="ta">எமது கிளைகள்</span><span class="en">Our branches</span></h2>
+    <p class="lead"><span class="ta">எல்லா கிளைகளும் தினமும் காலை 8:00 – மாலை 5:30 வரை திறந்திருக்கும்.</span><span class="en">All branches are open every day, 8:00 AM – 5:30 PM.</span></p>
+    <div class="br" id="brGrid"></div>
+  </div>
+</section>
+
+<!-- ========== SHARE ========== -->
+<style>
+.share{background:linear-gradient(135deg,#0b1d4a,#132b66);color:#fff;text-align:center}
+.share h2{color:#fff}
+.share p{color:#cdd8f3;max-width:640px;margin:12px auto 0}
+.share .row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:26px}
+.share .wa{font-size:17px;min-height:54px;padding:12px 28px}
+.share .ghost{min-height:54px}
+#copied{min-height:24px;margin-top:10px;color:var(--yel);font-weight:600}
+.leaf{display:block;margin:30px auto 0;max-width:300px;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+</style>
+<section class="share" id="share">
+  <div class="wrap">
+    <h2><span class="ta">உங்கள் நண்பர்களுக்கும் சொல்லுங்கள்!</span><span class="en">Tell your friends!</span></h2>
+    <p><span class="ta">இந்தப் பக்கத்தை உங்கள் வகுப்பு, நண்பர்கள் WhatsApp குழுக்களில் பகிருங்கள். O/L எழுதிய எல்லோருக்கும் பயன்படும்.</span><span class="en">Share this page in your class and friends' WhatsApp groups – it helps everyone who just finished O/L.</span></p>
+    <div class="row">
+      <a class="btn wa" id="waShare" href="https://wa.me/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.4.2.5.3.1.2.1.7-.1 1.3z"/></svg><span class="ta">WhatsApp-ல் பகிருங்கள்</span><span class="en">Share on WhatsApp</span></a>
+      <a class="btn ghost" id="fbShare" href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+      <button class="btn ghost" id="copyBtn" type="button"><span class="ta">இணைப்பை நகலெடு</span><span class="en">Copy link</span></button>
+    </div>
+    <div id="copied" aria-live="polite"></div>
+    <img class="leaf" src="images/after-ol-leaflet.jpg" alt="DMI After O/L leaflet">
+  </div>
+</section>
+
+<!-- ========== FOOTER + FLOAT ========== -->
+<style>
+footer{background:#071433;color:#b9c6e6;padding:30px 0 90px;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 30px;justify-content:space-between;align-items:center}
+footer b{color:#fff}footer a{color:var(--yel);text-decoration:none}
+.float{position:fixed;right:16px;bottom:16px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.float svg{width:32px;height:32px}
+</style>
+<footer>
+  <div class="wrap">
+    <div><b>DMI Computer Education</b> · Since 2008<br>“Quality education creates bright future.”</div>
+    <div>WhatsApp / Hotline: <a href="https://wa.me/94777173517" target="_blank" rel="noopener">0777 17 35 17</a> · <a href="https://www.dmi.lk" target="_blank" rel="noopener">www.dmi.lk</a> · <a href="https://www.tiktok.com/@dmijaffna" target="_blank" rel="noopener">TikTok</a></div>
+    <div>© 2026 DMI Computer Education</div>
+  </div>
+</footer>
+<a class="float" data-wa="float" href="https://wa.me/94777173517" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.4.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
+
+<script>
+{
+// ---------- SETTINGS (edit here) ----------
+const WA = '94777173517';                       // DMI WhatsApp hotline
+const LIVE_URL = 'https://www.dmi.lk/ol/';  // where this page will live on dmi.lk
+const PAGE = /(dmi\.lk|github\.io)$/.test(location.hostname) ? location.origin + location.pathname : LIVE_URL;
+
+// ---------- COURSES ----------
+// img = file inside the images/ folder. If the file is missing, a coloured card with the short name shows instead.
+const IT = [
+ {id:'diploma-it', short:'Diploma in IT', en:'Diploma in IT', ta:'தகவல் தொழில்நுட்ப டிப்ளோமா', pts_en:['Computer basics, Windows & internet','MS Word, Excel, PowerPoint','AI Essentials module – 20 hours, theory + practical','Practical projects and certificate'], pts_ta:['கணினி அடிப்படை, Windows, இணையம்','MS Word, Excel, PowerPoint','AI Essentials – 20 மணி நேரம் (கோட்பாடு + செய்முறை)','செயற்திட்டங்களும் சான்றிதழும்']},
+ {id:'ms-office-ai', short:'MS Office + AI', en:'MS Office with AI', ta:'AI உடன் MS Office', pts_en:['Word, Excel and PowerPoint for school and work','Using AI tools to write, summarise and plan','Short course – great first step'], pts_ta:['பாடசாலைக்கும் வேலைக்கும் Word, Excel, PowerPoint','AI கருவிகள் மூலம் எழுதுதல், சுருக்குதல், திட்டமிடல்','முதல் படிக்கு சிறந்த குறுகிய கற்கை']},
+ {id:'graphic-design', short:'Graphic Design', en:'Graphic Design', ta:'கிராபிக் வடிவமைப்பு', pts_en:['Photoshop and Canva','Posters, logos and social media designs','Build your own design portfolio'], pts_ta:['Photoshop, Canva','போஸ்டர், லோகோ, சமூக ஊடக வடிவமைப்பு','உங்கள் சொந்த design portfolio']},
+ {id:'web-design', short:'Web Design', en:'Web Design', ta:'இணையத்தள வடிவமைப்பு', pts_en:['HTML, CSS, JavaScript','Bootstrap and Figma','Design and publish your own website'], pts_ta:['HTML, CSS, JavaScript','Bootstrap, Figma','உங்கள் சொந்த இணையத்தளத்தை உருவாக்குங்கள்']},
+ {id:'video-editing', short:'Video Editing', en:'Video Editing', ta:'வீடியோ எடிட்டிங்', pts_en:['Edit videos, reels and TikToks','Titles, music, effects and colour','AI video tools'], pts_ta:['வீடியோ, Reels, TikTok எடிட்டிங்','தலைப்பு, இசை, effects','AI வீடியோ கருவிகள்']},
+ {id:'autocad', short:'AutoCAD', en:'AutoCAD 2D & 3D', ta:'AutoCAD 2D & 3D', pts_en:['40-hour course','2D drawings and 3D models','For engineering, building and design careers'], pts_ta:['40 மணி நேரக் கற்கை','2D வரைபடங்கள், 3D மாதிரிகள்','பொறியியல், கட்டட, வடிவமைப்புத் துறைகளுக்கு']},
+ {id:'programming', short:'Programming', en:'Programming – Python, C++, Java', ta:'நிரலாக்கம் – Python, C++, Java', pts_en:['Start coding from zero','Python, C++ and Java','Logic and problem solving for IT degrees'], pts_ta:['பூஜ்ஜியத்திலிருந்து coding','Python, C++, Java','IT பட்டப்படிப்புக்கு அடித்தளம்']}
+];
+const EN = [
+ {id:'spoken-english', short:'Spoken English', en:'Spoken English', ta:'பேச்சு ஆங்கிலம்', pts_en:['Beginner to Advanced','Speaking, listening, grammar and vocabulary','Presentations and interview practice'], pts_ta:['ஆரம்பம் முதல் உயர்நிலை வரை','பேசுதல், கேட்டல், இலக்கணம், சொற்கள்','Presentation, நேர்முகப் பயிற்சி']},
+ {id:'diploma-english', short:'Diploma in English', en:'Diploma in English', ta:'ஆங்கில டிப்ளோமா', pts_en:['All four skills: speaking, listening, reading, writing','Unit exams through the course','Diploma certificate'], pts_ta:['பேசுதல், கேட்டல், வாசித்தல், எழுதுதல்','ஒவ்வொரு பகுதிக்கும் பரீட்சை','டிப்ளோமா சான்றிதழ்']},
+ {id:'ielts', short:'IELTS', en:'IELTS Preparation', ta:'IELTS பயிற்சி', pts_en:['Academic, General Training and UKVI','Practice tests and speaking mock tests','Register for the exam at our British Council Registration Centre'], pts_ta:['Academic, General Training, UKVI','மாதிரிப் பரீட்சைகள், Speaking mock test','British Council பதிவு நிலையத்தில் பரீட்சைப் பதிவு']},
+ {id:'pte', short:'PTE', en:'PTE Preparation', ta:'PTE பயிற்சி', pts_en:['Computer-based English test','Practice for every question type','For study and visas abroad'], pts_ta:['கணினி அடிப்படையிலான ஆங்கிலப் பரீட்சை','எல்லா வினா வகைகளுக்கும் பயிற்சி','வெளிநாட்டுக் கல்வி, விசாவுக்கு']},
+ {id:'ukvi', short:'UKVI A1 · B1', en:'UKVI A1 & B1', ta:'UKVI A1 & B1', pts_en:['English tests for UK visas','Speaking and listening practice','Step-by-step exam guidance'], pts_ta:['UK விசாவுக்கான ஆங்கிலப் பரீட்சை','பேசுதல், கேட்டல் பயிற்சி','படிப்படியான வழிகாட்டல்']},
+ {id:'spoken-sinhala', short:'Spoken Sinhala', en:'Spoken Sinhala', ta:'பேச்சு சிங்களம்', pts_en:['Start from the basics','Everyday conversations','Useful for jobs and government work'], pts_ta:['அடிப்படையிலிருந்து','அன்றாட உரையாடல்கள்','வேலை, அரச பணிகளுக்குப் பயன்படும்']}
+];
+
+// ---------- STUDENT FEEDBACK ----------
+// Add REAL feedback from your students here (with their permission). Leave empty to hide the cards.
+// Example: {name:'Name', course:'Spoken English', branch:'Jaffna', ta:'தமிழில் கருத்து', en:'Feedback in English', photo:'images/fb-name.jpg'}
+const FEEDBACK = [];
+
+// ---------- BRANCHES ----------
+const BR = [
+ {en:'Jaffna', ta:'யாழ்ப்பாணம்', a_en:'No.113, Kannathiddy Road (near Science Hall)', a_ta:'இல. 113, கன்னாதிட்டி வீதி (சயன்ஸ் ஹோல் அருகில்)', land:'021 222 4403', mob:'077 724 0707'},
+ {en:'Nelliady', ta:'நெல்லியடி', a_en:'M.M.V. Road, near Central College, opposite Kali Temple', a_ta:'M.M.V. வீதி, மத்திய மகா வித்தியாலயம் அருகில், காளி கோவில் முன்பாக', land:'021 226 2470', mob:'077 757 7333'},
+ {en:'Chavakachcheri', ta:'சாவகச்சேரி', a_en:'Kandy Road, near HNB Bank (MPCS Building)', a_ta:'கண்டி வீதி, HNB வங்கி அருகில் (M.P.C.S கட்டடம்)', land:'021 227 0775', mob:'077 722 7074'},
+ {en:'Chunnakam', ta:'சுன்னாகம்', a_en:'No.273, K.K.S. Road (above Sathosa)', a_ta:'இல. 273, கே.கே.எஸ். வீதி (சதொச மேல்மாடி)', land:'021 224 1970', mob:'077 603 2300'},
+ {en:'Sandilipay', ta:'சண்டிலிப்பாய்', a_en:'Seerani Junction', a_ta:'சீரணி சந்தி', land:'021 225 6665', mob:'076 135 4503'},
+ {en:'Kilinochchi', ta:'கிளிநொச்சி', a_en:'A9 Road, Anandapuram (opposite Central College ground)', a_ta:'A9 வீதி, ஆனந்தபுரம் (மத்திய கல்லூரி மைதானம் முன்பாக)', land:'021 228 5655', mob:'077 639 8096'}
+];
+
+// ---------- helpers ----------
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const both = (ta, en) => `<span class="ta">${esc(ta)}</span><span class="en">${esc(en)}</span>`;
+const waLink = msg => `https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
+const tel = n => 'tel:+94' + n.replace(/\D/g,'').replace(/^0/,'');
+
+const card = (c, kind) => `
+<article class="course ${kind}">
+  <div class="pic">
+    <div class="fb">${esc(c.short)}<small>DMI · After O/L</small></div>
+    <img src="images/${c.id}.jpg" alt="${esc(c.en)}" loading="lazy" onerror="this.remove()">
+    <span class="tag">${kind === 'eng' ? 'English' : 'IT'}</span>
+  </div>
+  <div class="body">
+    <h3>${both(c.ta, c.en)}</h3>
+    <p class="sub">${both(c.en, c.ta)}</p>
+    <ul class="ta">${c.pts_ta.map(p => `<li>${esc(p)}</li>`).join('')}</ul>
+    <ul class="en">${c.pts_en.map(p => `<li>${esc(p)}</li>`).join('')}</ul>
+    <a class="btn wa" href="${waLink('வணக்கம் DMI, O/L முடித்துள்ளேன். ' + c.en + ' கற்கைநெறி பற்றி விபரம் தேவை. (Hi DMI, I finished O/L and would like details about ' + c.en + '.)')}" target="_blank" rel="noopener">${both('விபரம் கேளுங்கள்', 'Ask for details')}</a>
+  </div>
+</article>`;
+
+document.getElementById('itGrid').innerHTML = IT.map(c => card(c, 'it')).join('');
+document.getElementById('enGrid').innerHTML = EN.map(c => card(c, 'eng')).join('');
+
+const fb = document.getElementById('fbGrid');
+if (FEEDBACK.length) {
+  fb.innerHTML = FEEDBACK.map(f => `
+  <div class="q"><p class="ta">“${esc(f.ta || f.en)}”</p><p class="en">“${esc(f.en || f.ta)}”</p>
+    <div class="who">${f.photo ? `<img src="${esc(f.photo)}" alt="">` : `<i>${esc(f.name[0])}</i>`}<div><b>${esc(f.name)}</b><small>${esc(f.course)} · ${esc(f.branch)}</small></div></div></div>`).join('');
+} else fb.remove();
+
+document.getElementById('brGrid').innerHTML = BR.map(b => `
+<div class="b">
+  <h3>${both(b.ta, b.en)}</h3>
+  <p>${both(b.a_ta, b.a_en)}</p>
+  <div class="ph">
+    <a class="m" href="${tel(b.mob)}">${esc(b.mob)}</a>
+    <a href="${tel(b.land)}">${esc(b.land)}</a>
+    <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('DMI Computer Education ' + b.en)}" target="_blank" rel="noopener">${both('வரைபடம்', 'Map')}</a>
+  </div>
+</div>`).join('');
+
+// general WhatsApp chat buttons
+const hello = 'வணக்கம் DMI, நான் O/L பரீட்சை எழுதியுள்ளேன். After O/L கற்கைநெறிகள் பற்றி விபரம் தேவை. (Hi DMI, I finished O/L and want details about your courses.)';
+const helloFb = 'வணக்கம் DMI, நான் உங்கள் மாணவர். எனது கருத்து: ';
+document.querySelectorAll('[data-wa]').forEach(a => a.href = waLink(a.dataset.wa === 'feedback' ? helloFb : a.dataset.wa === 'combo' ? 'வணக்கம் DMI, IT + English இரண்டு கற்கைகளுக்குமான விசேட சலுகை பற்றி அறிய விரும்புகிறேன்.' : hello));
+
+// share buttons
+const shareText = '📚 O/L எழுதி முடித்தவர்களுக்கு! IT + English + AI கற்கைநெறிகள் – DMI Computer Education (Since 2008). புதிய வகுப்புகள் 28/12/2026 முதல். 6 கிளைகள். விபரம் இங்கே 👉 ' + PAGE;
+document.getElementById('waShare').href = 'https://wa.me/?text=' + encodeURIComponent(shareText);
+document.getElementById('fbShare').href = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(PAGE);
+const out = document.getElementById('copied');
+document.getElementById('copyBtn').addEventListener('click', async () => {
+  const ta = document.documentElement.lang === 'ta';
+  try { await navigator.clipboard.writeText(PAGE); out.textContent = ta ? 'இணைப்பு நகலெடுக்கப்பட்டது ✓' : 'Link copied ✓'; }
+  catch (e) { out.textContent = PAGE; }
+});
+
+// language toggle (remembered on this phone)
+const setLang = l => { document.documentElement.lang = l; try { localStorage.setItem('dmiLang', l); } catch (e) {} };
+try { const s = localStorage.getItem('dmiLang'); if (s === 'en' || s === 'ta') document.documentElement.lang = s; } catch (e) {}
+document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.l)));
+}
+</script>
+</body>
+</html>

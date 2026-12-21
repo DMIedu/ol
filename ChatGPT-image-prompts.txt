@@ -1,0 +1,62 @@
+DMI AFTER O/L PAGE – CHATGPT IMAGE PROMPTS
+==========================================
+
+HOW TO USE
+1. Paste the STYLE line first, then ONE course prompt below it, into ChatGPT.
+2. Download the image and rename it EXACTLY to the file name shown (e.g. ielts.jpg).
+3. Put it in the "images" folder next to index.html. The page picks it up automatically.
+   (If an image is missing, the page shows a coloured card with the course name instead.)
+4. Later you can swap any of these for a real photo of DMI students using the same file name.
+
+STYLE (paste first every time):
+Realistic, bright, professional photograph, landscape 3:2 (1536x1024). Sri Lankan Tamil students around 16-17 years old who have just finished O/L, neat casual or white school-style shirts, natural friendly smiles, modern clean classroom or computer lab, soft daylight, shallow depth of field. Colour accents in navy blue, yellow and orange. No text, no letters, no logos, no watermarks on the image. Keep the main subject in the centre so it can be cropped.
+
+---------------------------------------------------------------
+IT COURSES
+---------------------------------------------------------------
+diploma-it.jpg
+A boy and a girl working together at desktop computers in a modern computer lab, one pointing at the screen showing spreadsheets and documents, a lecturer standing behind them guiding, rows of computers in the background.
+
+ms-office-ai.jpg
+A girl at a laptop with a document and an Excel chart on screen, a soft glowing AI assistant chat panel beside it on the screen, she looks confident and focused, notebook and pen on the desk.
+
+graphic-design.jpg
+A creative student using a drawing tablet and a large monitor showing a colourful poster design with shapes and colour swatches, design sketches pinned on the wall behind.
+
+web-design.jpg
+A student coding a website, the monitor shows a clean website layout on one side and colourful HTML/CSS code on the other, a second student watching and smiling, laptop and coffee mug on the desk.
+
+video-editing.jpg
+A student editing a video on a computer with a timeline and video clips visible on the screen, wearing headphones around the neck, a small camera and ring light on the desk.
+
+autocad.jpg
+A student at a large monitor showing a 3D house model and 2D floor plan drawings (generic, no readable text), engineering ruler and drawing sheets on the desk, modern lab.
+
+programming.jpg
+Two students pair-programming at a laptop, the screen shows colourful Python code, they are smiling as the program runs, sticky notes with flow-chart doodles on the wall.
+
+---------------------------------------------------------------
+ENGLISH & LANGUAGE COURSES
+---------------------------------------------------------------
+spoken-english.jpg
+A confident Tamil girl in a white shirt speaking in front of a small class, classmates listening and smiling, bright classroom with a whiteboard behind her (no readable words).
+
+diploma-english.jpg
+A group of four students sitting around a table with English textbooks and notebooks, discussing and laughing, a teacher joining the conversation.
+
+ielts.jpg
+A student wearing headphones taking a practice English listening test at a desk, a question paper and pencil in front of her, calm exam-preparation atmosphere, clock on the wall.
+
+pte.jpg
+A student sitting at a computer with a headset and microphone, speaking into the microphone for a computer-based English test, focused expression, quiet modern test room.
+
+ukvi.jpg
+A young adult student practising an English speaking test with a teacher across the desk, a small travel suitcase and a passport-shaped booklet (no flag, no readable text) on the side, hopeful study-abroad mood.
+
+spoken-sinhala.jpg
+Two Tamil students and a friendly teacher practising conversation in a classroom, everyone smiling and talking, a relaxed and welcoming everyday-conversation mood.
+
+---------------------------------------------------------------
+OPTIONAL – SHARE PICTURE (shows when the link is posted on WhatsApp/Facebook)
+share-cover.jpg (1200x630)
+A bright banner-style photo of three smiling Sri Lankan Tamil students (two girls, one boy) holding a laptop and an English book, standing in a modern campus corridor, plenty of empty space on the left side for text to be added later. No text in the image.
