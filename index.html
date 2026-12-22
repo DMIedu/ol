@@ -60,6 +60,7 @@ html[lang=ta] .lang [data-l=ta],html[lang=en] .lang [data-l=en]{background:var(-
     <nav>
       <a href="#it"><span class="ta">IT கற்கைகள்</span><span class="en">IT courses</span></a>
       <a href="#english"><span class="ta">ஆங்கிலம்</span><span class="en">English</span></a>
+      <a href="#ielts">IELTS</a>
       <a href="#batches"><span class="ta">புதிய வகுப்புகள்</span><span class="en">New batches</span></a>
       <a href="#branches"><span class="ta">கிளைகள்</span><span class="en">Branches</span></a>
     </nav>
@@ -163,6 +164,86 @@ html[lang=ta] .lang [data-l=ta],html[lang=en] .lang [data-l=en]{background:var(-
     <h2><span class="ta">ஆங்கிலம் & மொழிக் கற்கைகள்</span><span class="en">English & language courses</span></h2>
     <p class="lead"><span class="ta">ஆங்கிலத்தில் நம்பிக்கையுடன் பேசுங்கள். IELTS, PTE, UKVI பரீட்சைகளுக்கும் தயாராகுங்கள் – DMI ஒரு British Council IELTS Registration Centre.</span><span class="en">Speak English with confidence, and prepare for IELTS, PTE and UKVI – DMI is a British Council IELTS Registration Centre.</span></p>
     <div class="grid" id="enGrid"></div>
+  </div>
+</section>
+
+<!-- ========== IELTS CENTRE ========== -->
+<style>
+.ielts{background:var(--navy);color:#fff}
+.ielts h2,.ielts h3{color:#fff}
+.bc{display:flex;flex-wrap:wrap;gap:20px 28px;align-items:center}
+.bc img{background:#fff;border-radius:14px;padding:12px 16px;width:min(340px,100%);height:auto}
+.bc p{margin:8px 0 0;color:#cdd8f3;max-width:640px}
+.award{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:22px;margin-top:34px;align-items:stretch}
+.award .txt{background:var(--yel);color:var(--navy);border-radius:20px;padding:26px 26px 28px;display:flex;flex-direction:column;gap:12px}
+.award .txt small{font-weight:600;font-size:14px}
+.award .txt h3{color:var(--navy);font:700 clamp(24px,3.4vw,34px)/1.15 Oswald,"Noto Sans Tamil",sans-serif}
+.award .txt p{margin:0;font-size:15.5px}
+.big{display:flex;flex-wrap:wrap;gap:12px;margin-top:auto}
+.big div{background:rgba(255,255,255,.6);border-radius:14px;padding:10px 16px}
+.big b{display:block;font:700 30px/1.1 Oswald,sans-serif;color:var(--org)}
+.big span{font-size:13.5px;font-weight:600}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pics img{width:100%;height:100%;max-height:420px;object-fit:cover;border-radius:16px;display:block}
+.disc{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin-top:22px;background:var(--org);border-radius:18px;padding:20px 24px}
+.disc h3{font:600 21px/1.3 Poppins,"Noto Sans Tamil",sans-serif}
+.disc p{margin:4px 0 0}
+.disc .btn{background:var(--navy);color:#fff}
+.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:34px}
+.tools a{display:flex;flex-direction:column;gap:6px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:18px;text-decoration:none;min-height:130px}
+.tools a:hover{border-color:var(--yel);background:rgba(255,255,255,.12)}
+.tools b{font-size:17px;color:var(--yel)}
+.tools span{font-size:14.5px;color:#d7e0f7}
+.tools b span,.tools em span{color:inherit;font-size:inherit}
+.tools em{font-style:normal;margin-top:auto;font-weight:600;font-size:14px}
+.tools .ai{background:linear-gradient(135deg,#1d4fd6,#132b66);border-color:#6fb4ff}
+@media(max-width:860px){.award{grid-template-columns:1fr}.tools{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.tools{grid-template-columns:1fr}}
+</style>
+<section class="ielts" id="ielts">
+  <div class="wrap">
+    <div class="bc">
+      <img src="images/bc-ielts-registration-centre.png" alt="British Council IELTS Registration Centre">
+      <div>
+        <h2><span class="ta">IELTS பரீட்சைப் பதிவு நிலையம்</span><span class="en">IELTS Registration Centre</span></h2>
+        <p><span class="ta">DMI ஒரு British Council IELTS Registration Centre. பயிற்சியும் பரீட்சைப் பதிவும் ஒரே இடத்தில் – Academic, General Training, UKVI.</span><span class="en">DMI is a British Council IELTS Registration Centre. Train and register for your exam in one place – Academic, General Training and UKVI.</span></p>
+      </div>
+    </div>
+
+    <div class="award">
+      <div class="txt">
+        <small>British Council IELTS Award of Excellence 2025</small>
+        <h3><span class="ta">இலங்கையில் அதிக IELTS பதிவுகளுக்கான 2ஆம் இடம் (2nd Runner-up)</span><span class="en">2nd Runner-up for Highest IELTS Volume in Sri Lanka</span></h3>
+        <p><span class="ta">British Council IELTS Partners Meet 2026 இல் DMI Computer Education க்கு வழங்கப்பட்டது. வடக்கிலிருந்து தேசிய அங்கீகாரம்!</span><span class="en">Presented to DMI Computer Education at the British Council IELTS Partners Meet 2026 – from the North to national recognition.</span></p>
+        <div class="big">
+          <div><b>1,000+</b><span class="ta">IELTS மாணவர்கள்</span><span class="en">IELTS students</span></div>
+          <div><b>2nd</b><span class="ta">இலங்கையில்</span><span class="en">in Sri Lanka</span></div>
+          <div><b>2008</b><span class="ta">முதல் சேவையில்</span><span class="en">serving since</span></div>
+        </div>
+      </div>
+      <div class="pics">
+        <img src="images/award-trophy.jpg" alt="DMI British Council IELTS Award of Excellence 2025" loading="lazy">
+        <img src="images/award-team.jpg" alt="DMI team receiving the British Council IELTS award" loading="lazy">
+      </div>
+    </div>
+
+    <div class="disc">
+      <div>
+        <h3><span class="ta">IELTS கற்கை & பரீட்சைப் பதிவுக்கு விசேட கழிவுகள்</span><span class="en">Special IELTS discounts</span></h3>
+        <p><span class="ta">DMI-யில் IELTS படித்து, பரீட்சையையும் எம்மூடாகப் பதிவு செய்பவர்களுக்கு – விபரங்களுக்கு எம்மிடம் கேளுங்கள்.</span><span class="en">For students who train and register for the IELTS exam with DMI – ask us for details.</span></p>
+      </div>
+      <a class="btn" data-wa="ielts" href="https://wa.me/94777173517" target="_blank" rel="noopener"><span class="ta">கழிவு பற்றிக் கேளுங்கள்</span><span class="en">Ask about discounts</span></a>
+    </div>
+
+    <h3 style="margin-top:40px;font:600 22px/1.3 Poppins,'Noto Sans Tamil',sans-serif"><span class="ta">DMI IELTS ஒன்லைன் பயிற்சித் தளம் – இலவசமாக முயற்சி செய்யுங்கள்</span><span class="en">DMI IELTS online practice – try it free</span></h3>
+    <div class="tools">
+      <a class="ai" href="https://dmiedu.github.io/IELTS-LMS/book%2020%20speaking%20test%201.html" target="_blank" rel="noopener"><b><span class="ta">AI Speaking பயிற்சி</span><span class="en">AI Speaking practice</span></b><span class="ta">AI மதிப்பெண் வழங்கும் IELTS Speaking பயிற்சிப் பரீட்சைகள்</span><span class="en">IELTS Speaking practice tests scored by AI</span><em><span class="ta">முயற்சி செய்யுங்கள் →</span><span class="en">Try now →</span></em></a>
+      <a href="https://dmiedu.github.io/IELTS/speaking/index.html" target="_blank" rel="noopener"><b><span class="ta">Speaking வினாக்கள்</span><span class="en">Speaking question bank</span></b><span class="ta">Part 1, 2, 3 – அதிகம் கேட்கப்படும் & புதிய வினாக்கள்</span><span class="en">Part 1, 2 and 3 – most asked and latest questions</span><em><span class="ta">திறக்க →</span><span class="en">Open →</span></em></a>
+      <a href="https://dmiedu.github.io/IELTS-LMS/index.html" target="_blank" rel="noopener"><b>DMI IELTS LMS</b><span class="ta">பயிற்சி வினாத்தாள்கள், வீடியோ பாடங்கள், சொற்கள், முன்னேற்றக் கண்காணிப்பு</span><span class="en">Practice papers, video lessons, vocabulary and progress tracking</span><em><span class="ta">LMS திறக்க →</span><span class="en">Open LMS →</span></em></a>
+      <a href="https://dmiedu.github.io/IELTS/level-test/" target="_blank" rel="noopener"><b><span class="ta">இலவச IELTS Level Test</span><span class="en">Free IELTS level test</span></b><span class="ta">உங்கள் தற்போதைய ஆங்கில மட்டத்தை அறியுங்கள்</span><span class="en">Find out your current English level</span><em><span class="ta">தொடங்க →</span><span class="en">Start →</span></em></a>
+      <a href="https://dmiedu.github.io/IELTS/band-calculator/" target="_blank" rel="noopener"><b>Band Calculator</b><span class="ta">உங்கள் மொத்த IELTS band ஐக் கணக்கிடுங்கள்</span><span class="en">Work out your overall IELTS band</span><em><span class="ta">கணக்கிட →</span><span class="en">Calculate →</span></em></a>
+      <a href="https://dmiedu.github.io/IELTS-LMS/mock-test.html" target="_blank" rel="noopener"><b><span class="ta">மாதாந்த Mock Test</span><span class="en">Monthly mock tests</span></b><span class="ta">DMI ஆய்வுகூடத்தில் முழு நேர IELTS மாதிரிப் பரீட்சை</span><span class="en">Full timed IELTS mock exams in the DMI lab</span><em><span class="ta">விபரம் →</span><span class="en">Details →</span></em></a>
+    </div>
   </div>
 </section>
 
@@ -414,7 +495,7 @@ document.getElementById('brGrid').innerHTML = BR.map(b => `
 // general WhatsApp chat buttons
 const hello = 'வணக்கம் DMI, நான் O/L பரீட்சை எழுதியுள்ளேன். After O/L கற்கைநெறிகள் பற்றி விபரம் தேவை. (Hi DMI, I finished O/L and want details about your courses.)';
 const helloFb = 'வணக்கம் DMI, நான் உங்கள் மாணவர். எனது கருத்து: ';
-document.querySelectorAll('[data-wa]').forEach(a => a.href = waLink(a.dataset.wa === 'feedback' ? helloFb : a.dataset.wa === 'combo' ? 'வணக்கம் DMI, IT + English இரண்டு கற்கைகளுக்குமான விசேட சலுகை பற்றி அறிய விரும்புகிறேன்.' : hello));
+document.querySelectorAll('[data-wa]').forEach(a => a.href = waLink(a.dataset.wa === 'feedback' ? helloFb : a.dataset.wa === 'combo' ? 'வணக்கம் DMI, IT + English இரண்டு கற்கைகளுக்குமான விசேட சலுகை பற்றி அறிய விரும்புகிறேன்.' : a.dataset.wa === 'ielts' ? 'வணக்கம் DMI, IELTS கற்கை மற்றும் பரீட்சைப் பதிவுக்கான கழிவுகள் பற்றி அறிய விரும்புகிறேன். (Hi DMI, I would like to know about IELTS course and exam registration discounts.)' : hello));
 
 // share buttons
 const shareText = '📚 O/L எழுதி முடித்தவர்களுக்கு! IT + English + AI கற்கைநெறிகள் – DMI Computer Education (Since 2008). புதிய வகுப்புகள் 28/12/2026 முதல். 6 கிளைகள். விபரம் இங்கே 👉 ' + PAGE;
